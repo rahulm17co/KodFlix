@@ -1,0 +1,11 @@
+node_modules/
+.env
+**/.env
+backend/.env
+frontend/.env
+frontend/build/
+build/
+.vercel/
+**/.vercel/
+npm-debug.log*
+.DS_Store
